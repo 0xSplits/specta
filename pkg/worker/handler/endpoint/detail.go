@@ -21,7 +21,7 @@ func (h *Handler) detail() ([]detail, error) {
 				},
 				{
 					lab: "server",
-					url: []string{"https://server.testing.splits.org/metrics"},
+					url: []string{"https://server.testing.splits.org/api/test/healthcheck"},
 				},
 				{
 					lab: "specta",
@@ -43,7 +43,7 @@ func (h *Handler) detail() ([]detail, error) {
 				},
 				{
 					lab: "server",
-					url: []string{"https://server.staging.splits.org/metrics"},
+					url: []string{"https://server.staging.splits.org/api/test/healthcheck"},
 				},
 				{
 					lab: "specta",
@@ -65,7 +65,7 @@ func (h *Handler) detail() ([]detail, error) {
 				},
 				{
 					lab: "server",
-					url: []string{"https://server.production.splits.org/metrics", "https://api.splits.org/metrics"},
+					url: []string{"https://server.production.splits.org/api/test/healthcheck", "https://api.splits.org/api/test/healthcheck"},
 				},
 				{
 					lab: "specta",
